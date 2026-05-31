@@ -1,0 +1,183 @@
+:root {
+  --bk-red: #d62300;
+  --bk-orange: #ff8732;
+  --bk-yellow: #f5c242;
+  --bk-brown: #502314;
+  --bk-cream: #fff4df;
+  --bk-ink: #21140f;
+  --bk-line: #ead8bf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: #fff9ef;
+  color: var(--bk-ink);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+  background: var(--bk-brown);
+  border-bottom: 4px solid var(--bk-yellow);
+}
+
+.brand-mark {
+  display: inline-grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 2px solid var(--bk-yellow);
+  border-radius: 50%;
+  background: var(--bk-red);
+  color: #fff;
+  font-size: 0.9rem;
+}
+
+.app-header {
+  background:
+    linear-gradient(120deg, rgba(80, 35, 20, 0.98), rgba(214, 35, 0, 0.92)),
+    url('https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1600&q=80');
+  background-position: center;
+  background-size: cover;
+  color: #fff;
+}
+
+.eyebrow {
+  color: var(--bk-yellow);
+  letter-spacing: 0;
+}
+
+.toolbar .btn {
+  min-width: 128px;
+}
+
+.form-card,
+.metric,
+.product-card {
+  border: 1px solid var(--bk-line);
+  border-radius: 8px;
+}
+
+.form-card {
+  position: sticky;
+  top: 1rem;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.metric {
+  display: flex;
+  min-height: 84px;
+  flex-direction: column;
+  justify-content: center;
+  background: #fff;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(80, 35, 20, 0.08);
+}
+
+.metric-label {
+  color: #7a5b46;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.metric strong {
+  color: var(--bk-red);
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.search-box {
+  max-width: 340px;
+}
+
+.product-card {
+  height: 100%;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(80, 35, 20, 0.08);
+}
+
+.product-media {
+  height: 172px;
+  background: var(--bk-cream);
+}
+
+.product-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.product-placeholder {
+  display: grid;
+  width: 100%;
+  height: 100%;
+  place-items: center;
+  background: linear-gradient(135deg, var(--bk-cream), #ffe5b4);
+  color: var(--bk-brown);
+  font-size: 3rem;
+}
+
+.category-badge {
+  background: #fff1c4;
+  color: var(--bk-brown);
+}
+
+.price {
+  color: var(--bk-red);
+  font-size: 1.55rem;
+  font-weight: 800;
+}
+
+.product-meta {
+  color: #6f5a4b;
+  font-size: 0.92rem;
+}
+
+.ingredient-list {
+  min-height: 44px;
+}
+
+.card-actions .btn {
+  min-width: 44px;
+}
+
+.empty-state {
+  display: grid;
+  min-height: 280px;
+  place-items: center;
+  border: 1px dashed var(--bk-line);
+  border-radius: 8px;
+  background: #fff;
+  color: #7a5b46;
+  text-align: center;
+}
+
+@media (max-width: 991.98px) {
+  .form-card {
+    position: static;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .summary-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .search-box {
+    max-width: none;
+  }
+
+  .toolbar .btn {
+    min-width: 0;
+  }
+}

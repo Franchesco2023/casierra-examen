@@ -1,0 +1,30 @@
+{
+  "name": "burgerking-backend",
+  "version": "1.0.0",
+  "description": "Backend REST API para manejar productos y combos del menu Burger King con Node.js, Express y MongoDB.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "mongoose",
+    "backend",
+    "burgerking"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "latest",
+    "dotenv": "latest",
+    "express": "latest",
+    "mongoose": "latest"
+  },
+  "devDependencies": {
+    "nodemon": "latest"
+  }
+}
